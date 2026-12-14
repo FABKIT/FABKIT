@@ -169,6 +169,20 @@ export const CardTypes = {
 			"CardRarity",
 		],
 	},
+	token_weapon: {
+		label: "card.type.token_weapon",
+		fields: [
+			"CardName",
+			"CardText",
+			"CardPower",
+			"CardTalent",
+			"CardClass",
+			"CardSecondaryClass",
+			"CardWeapon",
+			"CardRarity",
+			"CardSubType",
+		],
+	},
 	weapon: {
 		label: "card.type.weapon",
 		fields: [

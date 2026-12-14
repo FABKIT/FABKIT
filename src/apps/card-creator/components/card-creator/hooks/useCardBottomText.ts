@@ -105,7 +105,7 @@ export function useCardBottomText() {
 
 		// Add weapon suffix for weapon types
 		if (
-			(CardType === "weapon" || CardType === "weapon_equipment") &&
+			(CardType === "weapon" || CardType === "weapon_equipment" || CardType === "token_weapon") &&
 			CardWeapon
 		) {
 			subtypeParts.push(CardWeapon); // Already in format "(1H)" or "(2H)"

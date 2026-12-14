@@ -88,7 +88,7 @@ function computeHalfBottomText(
 		if (subtypeKey) subtypeParts.push(t(subtypeKey));
 	}
 	if (
-		(CardType === "weapon" || CardType === "weapon_equipment") &&
+		(CardType === "weapon" || CardType === "weapon_equipment"|| CardType === "token_weapon") &&
 		CardWeapon
 	) {
 		subtypeParts.push(CardWeapon);

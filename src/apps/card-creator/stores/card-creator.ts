@@ -79,6 +79,7 @@ export const MELD_EXCLUDED_TYPES: CardType[] = [
 	"hero",
 	"weapon",
 	"demi_hero",
+	"token_weapon",
 	"weapon_equipment",
 	"meld",
 	"event",
