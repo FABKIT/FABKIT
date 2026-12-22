@@ -599,6 +599,7 @@ const FRAME_FAMILIES_BEFORE_VARIANTS: Record<string, string[]> = {
 	event: ["event"],
 	demi_hero: ["hero"],
 	weapon_equipment: ["weapon"],
+	token_weapon: ["weapon"],
 };
 
 describe("card variants: saving and loading", () => {

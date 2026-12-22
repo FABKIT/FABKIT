@@ -79,7 +79,7 @@ export function getCardBackTypesForCardType(
 	if (type === "demi_hero") {
 		return ["hero"];
 	}
-	if (type === "weapon_equipment") {
+	if (type === "weapon_equipment" || type === "token_weapon") {
 		return ["weapon"];
 	}
 	return ["general"];

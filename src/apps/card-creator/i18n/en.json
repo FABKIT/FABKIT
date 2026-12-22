@@ -15,6 +15,7 @@
 			"mentor": "Mentor",
 			"resource": "Resource",
 			"token": "Token",
+			"token_weapon": "Token Weapon",
 			"weapon": "Weapon",
 			"weapon_equipment": "Weapon Equipment",
 			"ally": "Ally",
